@@ -79,7 +79,7 @@ services:
       - reports:/reports:ro
     depends_on: [frontend, backend]
     ports:
-      - "80:80"
+      - "8080:80"
     networks: [appnet]
 
 volumes:
